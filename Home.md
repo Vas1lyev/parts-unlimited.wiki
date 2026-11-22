@@ -24,3 +24,10 @@ The repository is public. Collaborators will be added later when reviewer accoun
 ## Current phase
 
 The GitHub repository, project workspace, branding, and Wiki have been initialized.
+
+## Навигация
+
+- [Начало работы](Начало-работы)
+- [Окружение для разработки системы](Окружение-для-разработки-системы)
+- [Наша команда](Наша-команда)
+- [Предстоящие события](Предстоящие-события)
